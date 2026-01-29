@@ -3,9 +3,6 @@ Dining experience project
 Welcome to the official repository for my **Semester-1 Static Web Page Project**! . This is my college project 
 This project is a simple, responsive, and visually appealing **static website** built using **HTML**, **CSS**, and basic **JavaScript**, aimed at demonstrating front-end development fundamentals.
 
-📍 **Live Demo**:  
-🔗 [Visit the Website](https://ishanmakkar651.github.io/Semester-1-Project-Static-Web-page-/)
-
 ---
 
 ## ✨ Features
